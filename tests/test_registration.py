@@ -7,3 +7,13 @@ def test_registration_page_has_labeled_fields_and_disabled_register_button(clien
     assert '<label for="password">Password</label>' in page
     assert 'id="register-button"' in page
     assert "disabled" in page
+
+
+def test_server_rejects_username_with_non_alphanumeric_characters(client):
+    response = client.post(
+        "/",
+        data={"username": "not valid!", "password": "Strong1!"},
+    )
+
+    assert response.status_code == 400
+    assert "Username must contain only ASCII letters and numbers." in response.text
