@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Create account</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='styles.css') }}">
+  </head>
+  <body>
+    <main class="page-shell">
+      <section class="registration-card" aria-labelledby="page-title">
+        <p class="eyebrow">Welcome</p>
+        <h1 id="page-title">Create your account</h1>
+        <p class="intro">Set up your details to get started.</p>
+        <form method="post" novalidate>
+          <div class="field-group">
+            <label for="username">Username</label>
+            <input id="username" name="username" type="text" autocomplete="username">
+            <p class="field-hint">Use letters and numbers only.</p>
+          </div>
+          <div class="field-group">
+            <label for="password">Password</label>
+            <input id="password" name="password" type="password" autocomplete="new-password">
+            <p class="field-hint">Choose a secure password.</p>
+          </div>
+          <button id="register-button" type="submit" disabled>Register</button>
+        </form>
+      </section>
+    </main>
+  </body>
+</html>
