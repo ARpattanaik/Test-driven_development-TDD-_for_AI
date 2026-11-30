@@ -38,3 +38,4 @@ input:focus { outline: 3px solid rgb(37 99 235 / 22%); border-color: #2563eb; }
 .success-message { background: #ecfdf3; border: 1px solid #86efac; border-radius: .55rem; color: #166534; margin: 0 0 1.5rem; padding: .8rem .9rem; }
 button { width: 100%; padding: .85rem 1rem; border: 0; border-radius: .55rem; background: #2563eb; color: white; font: inherit; font-weight: 700; cursor: pointer; }
 button:disabled { background: #b7c2d4; cursor: not-allowed; }
+.form-status { color: #64748b; font-size: .875rem; margin: .75rem 0 0; text-align: center; }

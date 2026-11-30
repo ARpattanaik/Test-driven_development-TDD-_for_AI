@@ -5,6 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>Create account</title>
     <link rel="stylesheet" href="{{ url_for('static', filename='styles.css') }}">
+    <script src="{{ url_for('static', filename='registration.js') }}" defer></script>
   </head>
   <body>
     <main class="page-shell">
@@ -39,6 +40,7 @@
             {% endif %}
           </div>
           <button id="register-button" type="submit" disabled>Register</button>
+          <p class="form-status" id="form-status" aria-live="polite">Complete both fields to register.</p>
         </form>
       </section>
     </main>
