@@ -15,8 +15,11 @@
         <form method="post" novalidate>
           <div class="field-group">
             <label for="username">Username</label>
-            <input id="username" name="username" type="text" autocomplete="username">
-            <p class="field-hint">Use letters and numbers only.</p>
+            <input id="username" name="username" type="text" autocomplete="username" value="{{ username }}" aria-describedby="username-hint{% if errors and errors.username %} username-error{% endif %}"{% if errors and errors.username %} aria-invalid="true"{% endif %}>
+            <p class="field-hint" id="username-hint">Use letters and numbers only.</p>
+            {% if errors and errors.username %}
+              <p class="field-error" id="username-error" role="alert">{{ errors.username }}</p>
+            {% endif %}
           </div>
           <div class="field-group">
             <label for="password">Password</label>

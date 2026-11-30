@@ -33,5 +33,6 @@ label { display: block; font-weight: 700; margin-bottom: .5rem; }
 input { width: 100%; padding: .8rem .9rem; border: 1px solid #aeb9ca; border-radius: .55rem; font: inherit; }
 input:focus { outline: 3px solid rgb(37 99 235 / 22%); border-color: #2563eb; }
 .field-hint { color: #64748b; font-size: .875rem; margin: .45rem 0 0; }
+.field-error { color: #b42318; font-size: .875rem; margin: .45rem 0 0; }
 button { width: 100%; padding: .85rem 1rem; border: 0; border-radius: .55rem; background: #2563eb; color: white; font: inherit; font-weight: 700; cursor: pointer; }
 button:disabled { background: #b7c2d4; cursor: not-allowed; }
