@@ -30,7 +30,9 @@ h1 { margin: 0; font-size: clamp(1.8rem, 6vw, 2.5rem); letter-spacing: -.04em; }
 .intro { color: #5e6b7f; margin: .75rem 0 2rem; }
 .field-group { margin-bottom: 1.4rem; }
 label { display: block; font-weight: 700; margin-bottom: .5rem; }
+.password-control { position: relative; }
 input { width: 100%; padding: .8rem .9rem; border: 1px solid #aeb9ca; border-radius: .55rem; font: inherit; }
+.password-control input { padding-right: 8.6rem; }
 input:focus { outline: 3px solid rgb(37 99 235 / 22%); border-color: #2563eb; }
 .field-hint { color: #64748b; font-size: .875rem; margin: .45rem 0 0; }
 .field-error { color: #b42318; font-size: .875rem; margin: .45rem 0 0; }
@@ -38,4 +40,6 @@ input:focus { outline: 3px solid rgb(37 99 235 / 22%); border-color: #2563eb; }
 .success-message { background: #ecfdf3; border: 1px solid #86efac; border-radius: .55rem; color: #166534; margin: 0 0 1.5rem; padding: .8rem .9rem; }
 button { width: 100%; padding: .85rem 1rem; border: 0; border-radius: .55rem; background: #2563eb; color: white; font: inherit; font-weight: 700; cursor: pointer; }
 button:disabled { background: #b7c2d4; cursor: not-allowed; }
+.password-toggle { align-items: center; background: transparent; color: #1d4ed8; display: flex; font-size: .825rem; gap: .35rem; padding: .35rem .5rem; position: absolute; right: .3rem; top: 50%; transform: translateY(-50%); width: auto; }
+.password-toggle:hover { background: #eff6ff; }
 .form-status { color: #64748b; font-size: .875rem; margin: .75rem 0 0; text-align: center; }

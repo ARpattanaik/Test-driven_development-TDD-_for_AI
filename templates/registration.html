@@ -27,7 +27,13 @@
           </div>
           <div class="field-group">
             <label for="password">Password</label>
-            <input id="password" name="password" type="password" autocomplete="new-password" aria-describedby="password-requirements{% if errors and errors.password %} password-error{% endif %}"{% if errors and errors.password %} aria-invalid="true"{% endif %}>
+            <div class="password-control">
+              <input id="password" name="password" type="password" autocomplete="new-password" aria-describedby="password-requirements{% if errors and errors.password %} password-error{% endif %}"{% if errors and errors.password %} aria-invalid="true"{% endif %}>
+              <button class="password-toggle" id="password-toggle" type="button" aria-controls="password" aria-pressed="false">
+                <span aria-hidden="true">◉</span>
+                <span id="password-toggle-label">Show password</span>
+              </button>
+            </div>
             <ul class="requirements" id="password-requirements">
               <li>At least 6 characters</li>
               <li>One uppercase letter</li>

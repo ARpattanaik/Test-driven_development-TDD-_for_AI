@@ -2,6 +2,8 @@ const usernameInput = document.querySelector("#username");
 const passwordInput = document.querySelector("#password");
 const registerButton = document.querySelector("#register-button");
 const formStatus = document.querySelector("#form-status");
+const passwordToggle = document.querySelector("#password-toggle");
+const passwordToggleLabel = document.querySelector("#password-toggle-label");
 const asciiPunctuation = "!\"#$%&'()*+,-./:;<=>?@[\\]^_`{|}~";
 
 function hasValidUsername(value) {
@@ -26,3 +28,10 @@ function updateRegisterButton() {
 
 usernameInput.addEventListener("input", updateRegisterButton);
 passwordInput.addEventListener("input", updateRegisterButton);
+
+passwordToggle.addEventListener("click", () => {
+  const isHidden = passwordInput.type === "password";
+  passwordInput.type = isHidden ? "text" : "password";
+  passwordToggle.setAttribute("aria-pressed", String(isHidden));
+  passwordToggleLabel.textContent = isHidden ? "Hide password" : "Show password";
+});
